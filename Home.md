@@ -15,4 +15,6 @@ To use Tic-Tac Mobile JavaScript SDK, you need Node.js v6.4.0 or above.
 
 # Usage
 
-To authorize the API calls, create the instance of APIConsumer. Pass you Tic-Tac Mobile API access token as parameter:
+To authorize the API calls, create the instance of APIConsumer. Pass you Tic-Tac Mobile API access token as parameter. You can use token saved as environment variable or pass it as argument on **npm start **:
+`const token = process.env.API_TOKEN || args`
+`const consumer = new APIConsumer(token)`
