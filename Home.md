@@ -1,0 +1,18 @@
+![npm](https://img.shields.io/badge/npm-1.2.0-green.svg)
+# tic-tac-js-sdk
+The Tic-Tac Mobile Software Development Kit for JavaScript designed to provide an easy interface to communicate with [Tic-Tac Mobile REST API](https://www.tictacmobile.com/api) in order to develop integrations with [Tic-Tac Mobile](https://www.tictacmobile.com). SDK relies on Promises to simplify handling of the asynchronous requests to the API endpoints.
+
+# Features
+* Make http requests from node.js
+* Supports the Promise API
+* Automatic converts response data from XML to JSON
+* Descriptive error messages with status codes
+
+# Installation
+To use Tic-Tac Mobile JavaScript SDK, you need Node.js v6.4.0 or above.
+
+`npm install tic-tac-js-sdk`
+
+# Usage
+
+To authorize the API calls, create the instance of APIConsumer. Pass you Tic-Tac Mobile API access token as parameter:
