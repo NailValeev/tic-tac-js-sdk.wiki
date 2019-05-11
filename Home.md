@@ -23,5 +23,7 @@ To authorize the API calls, create the instance of APIConsumer. Pass you Tic-Tac
 
 Then use any of 27 methods available, for example:
 `consumer.getProjectsWithBudgetAndMembers()`
+
   `.then( // Handle data)`
+
   `.catch( // Expose error)`
