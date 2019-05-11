@@ -21,6 +21,22 @@ To authorize the API calls, create the instance of APIConsumer. Pass you Tic-Tac
 
 `const consumer = new APIConsumer(token)`
 
-Then use any of 27 available to call the API endpoints. SDK are Promise-based, so, it is easy to handle successful and failed requests:
+Then use any of available methods to call the API endpoints. SDK are Promise-based, so, it is easy to handle successful and failed requests:
 
 `consumer.getUsers().then( // Handle data).catch( // Expose error)`
+
+# Methods available
+List of 27 methods available, grouped by endpoints they making calls to:
+## users
+getUsers()
+getUser()
+addUser()
+## projects
+getProjects()
+getProjects()
+getProjectsWithMembers()
+()
+()()
+
+
+
