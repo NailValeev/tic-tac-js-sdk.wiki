@@ -28,42 +28,42 @@ Then use any of available methods to call the API endpoints. SDK are Promise-bas
 # Methods available
 List of 27 methods available, grouped by endpoints they making calls to:
 ## users
-getUsers()
-getUser()
-addUser()
+* getUsers()
+* getUser()
+* addUser()
 ## projects
-getProjects()
-getProjectsWithBudget()
-getProjectsWithMembers()
-getProjectsWithBudgetAndMembers()
-addProject()
+* getProjects()
+* getProjectsWithBudget()
+* getProjectsWithMembers()
+* getProjectsWithBudgetAndMembers()
+* addProject()
 ## utilizations
-getUtilizations()
+* getUtilizations()
 ## pricelists
-getPriceLists()
+* getPriceLists()
 ## invoices
-getInvoices()
-getInvoicesForProject()
+* getInvoices()
+* getInvoicesForProject()
 ## normaltimes
-getNormalTimes()
-getNormalTime()
+* getNormalTimes()
+* getNormalTime()
 ## userreports
-getUsersReports()
-getOneUserReports()
+* getUsersReports()
+* getOneUserReports()
 ## projectreports
-getProjectReports()
+* getProjectReports()
 ## timeplans
-getTimePlans()
-getTimePlansForProject()
-getUserTimePlans()
-getUserTimePlansForProject()
-getTimePlansSelected()
+* getTimePlans()
+* getTimePlansForProject()
+* getUserTimePlans()
+* getUserTimePlansForProject()
+* getTimePlansSelected()
 ## entries
-getEntries()
-getEntriesWithBudget()
-getProjectEntries()
-getProjectEntriesWithBudget()
-addEntry()
+* getEntries()
+* getEntriesWithBudget()
+* getProjectEntries()
+* getProjectEntriesWithBudget()
+* addEntry()
 
 
 
