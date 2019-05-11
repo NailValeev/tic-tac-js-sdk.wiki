@@ -33,10 +33,37 @@ getUser()
 addUser()
 ## projects
 getProjects()
-getProjects()
+getProjectsWithBudget()
 getProjectsWithMembers()
-()
-()()
+getProjectsWithBudgetAndMembers()
+addProject()
+## utilizations
+getUtilizations()
+## pricelists
+getPriceLists()
+## invoices
+getInvoices()
+getInvoicesForProject()
+## normaltimes
+getNormalTimes()
+getNormalTime()
+## userreports
+getUsersReports()
+getOneUserReports()
+## projectreports
+getProjectReports()
+## timeplans
+getTimePlans()
+getTimePlansForProject()
+getUserTimePlans()
+getUserTimePlansForProject()
+getTimePlansSelected()
+## entries
+getEntries()
+getEntriesWithBudget()
+getProjectEntries()
+getProjectEntriesWithBudget()
+addEntry()
 
 
 
