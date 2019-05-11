@@ -66,9 +66,6 @@ List of 27 methods available, grouped by endpoints they making calls to:
 * addEntry()
 
 # Sample app with Tic-tac Mobile JavaScript SDK, React.js, Next.js and Express.js
-
-## Source code:
-TODO
-## Demo:
+## Live demo:
 https://cscloud153.lnu.se/
 
